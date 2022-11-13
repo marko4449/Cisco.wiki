@@ -1,11 +1,11 @@
-##turn of debug all
+# turn of debug all
 
 undebug all
 
-##debug for icmp
+# debug for icmp
 
 en -> debug ip icmp
 
-##debug for rip
+# debug for rip
 
 en -> debug ip rip
