@@ -1,3 +1,7 @@
+#turn of debug all
+
+undebug all
+
 #debug for icmp
 
 en -> debug ip icmp
