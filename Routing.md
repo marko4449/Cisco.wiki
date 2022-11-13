@@ -1,8 +1,8 @@
-#adding static route
+# adding static route
 
 en -> conf t -> ip route $ip $subnetmask $nexthopip
 
-#shows ip routes
+# shows ip routes
 
 en -> sh ip route
 
