@@ -1,4 +1,4 @@
-# turn of debug all
+# turn off debug all
 
 undebug all
 
