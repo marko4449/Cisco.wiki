@@ -6,3 +6,6 @@ en -> conf t -> ip route $ip $subnetmask $nexthopip
 
 en -> sh ip route
 
+# show ip protocols 
+
+sh ip protocols
