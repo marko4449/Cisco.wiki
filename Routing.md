@@ -17,3 +17,7 @@ en -> sh ip rip database
 # default route
 
 en -> conf t -> route $routingprotocol -> default-information originate
+
+# passive interface
+
+en -> conf t -> route $routingprotocol -> passive-interface $int
