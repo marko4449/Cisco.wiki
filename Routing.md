@@ -8,4 +8,8 @@ en -> sh ip route
 
 # show ip protocols 
 
-sh ip protocols
+en -> sh ip protocols
+
+#show rip database
+
+en -> sh ip rip database
