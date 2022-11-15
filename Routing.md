@@ -13,3 +13,7 @@ en -> sh ip protocols
 # show rip database
 
 en -> sh ip rip database
+
+# default route
+
+en -> conf t -> route $routingprotocol -> default-information originate
