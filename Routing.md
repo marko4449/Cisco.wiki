@@ -10,6 +10,6 @@ en -> sh ip route
 
 en -> sh ip protocols
 
-#show rip database
+# show rip database
 
 en -> sh ip rip database
