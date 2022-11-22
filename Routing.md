@@ -1,28 +1,30 @@
-# adding static route
+# Basic commands
+
+## adding static route
 
 en -> conf t -> ip route $ip $subnetmask $nexthopip
 
-# shows ip routes
+## shows ip routes
 
 en -> sh ip route
 
-# show ip protocols 
+## show ip protocols 
 
 en -> sh ip protocols
 
-# show rip database
+## show rip database
 
 en -> sh ip rip database
 
-# default route
+## default route
 
 en -> conf t -> route $routingprotocol -> default-information originate
 
-# passive interface
+## passive interface
 
 en -> conf t -> route $routingprotocol -> passive-interface $int
 
-## OSPF
+# OSPF
 
 # adding area range
 
